@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CareConnect | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <div class="logo">CareConnect</div>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="doctors.html">Doctors</a>
+        <a href="book.html">Book Appointment</a>
+        <a href="userdata.html">User</a>
+        <a href="admin.html">Admin</a>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Healthcare, Made Simple</h1>
+    <p>Consult trusted doctors online with comfort and care.</p>
+    <button onclick="goBook()">Book an Appointment</button>
+</div>
+
+<!-- FEATURES -->
+<div class="features">
+    <a href="doctors.html" class="box">Qualified Doctors</a>
+    <a href="book.html" class="box">Easy Booking</a>
+    <a href="userdata.html" class="box">Patient Privacy</a>
+    
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-links">
+        <span onclick="info('About Us')">About Us</span>
+        <span onclick="info('Privacy Policy')">Privacy Policy</span>
+        <span onclick="info('Terms & Conditions')">Terms</span>
+    </div>
+    <div class="footer-social">
+        
+    </div>
+    <p>© 2025 CareConnect</p>
+</footer>
+
+<script>
+function goBook() {
+    window.location.href = "book.html";
+}
+
+function info(text) {
+    alert(text + " page coming soon.");
+}
+
+      lucide.createIcons();
+  
+</script>
+
+</body>
+</html>
+
+
+
+
+</body>
+</html>
+
